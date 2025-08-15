@@ -1,0 +1,9 @@
+USAR:
+EPIDEMIOLOGO= epidemiologo
+contraseña= 123
+
+AUXILIAR= auxiliar
+contraseña= 123
+
+root
+contraseña= 123
